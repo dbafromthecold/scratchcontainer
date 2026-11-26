@@ -1,4 +1,4 @@
-⁸# ScratchContainer
+# ScratchContainer
 
 A minimal, educational container runtime written in Go that demonstrates the core concepts of Linux containerization from scratch.
 
